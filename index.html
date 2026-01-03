@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>پدر بزرگ عزیزم</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Dark Mode Toggle -->
+<button id="darkToggle">🌙</button>
+
+<!-- Hero -->
+<section class="hero fade">
+    <div class="hero-bg"></div>
+    <img src="hero.jpg" alt="پدر عزیزم" class="hero-img">
+    <h1>پدربزرگ عزیزم</h1>
+    <p>این صفحه با احترام و عشق، فقط برای تو ساخته شده</p>
+
+    <a href="#letter" class="btn">نامه را بخوان</a>
+</section>
+
+<!-- Letter -->
+<section class="letter fade" id="letter">
+    <p>
+
+        پدربزرگ عزیزم،<br><br>
+تو فقط بزرگ‌تر خانواده نیستی،        
+تو ریشه‌ی ما هستی؛        
+         کسی که با صبر، تجربه و مهربانی‌اش راه را به ما نشان داد.<br><br>
+
+هر خاطره‌ای که از تو دارم،       
+پر از آرامش، حکمت و محبت است.        
+       بودنت برای ما نعمت است و حضورت، دلگرمی.<br><br>
+
+       روزت مبارک پدربزرگ مهربانم.
+    </p>
+
+</section>
+
+<!-- Memories -->
+<section class="memories fade">
+    <div class="card">
+        <img src="memory1.jpg" alt="خاطره ۱">
+        <p>حضور تو همیشه برای ما آرامش بوده است.</p>
+
+    </div>
+    <div class="card">
+        <img src="memory2.jpg" alt="خاطره ۲">
+        <p>بودن تو یعنی آرامش؛
+سایه‌ای امن که همیشه بالای سر ما بوده است.</p>
+    </div>
+      <div class="card">
+        <img src="memory3.jpg" alt="خاطره۲">
+        <p>از تو یاد گرفتیم زندگی یعنی صبر و مهربانی.</p>
+    </div>
+     <div class="card">
+        <img src="memory4.jpg" alt="خاطره ۲">
+        <p>با تو، دنیا امن‌تر و پر از لبخند بود.</p>
+    </div>
+</section>
+
+<!-- Final -->
+<section class="final fade">
+    <h2> اگر امروز خانواده‌ای محکم داریم،<br>به خاطر توست.</h2>
+
+</section>
+
+<!-- Footer -->
+<footer class="fade">
+    <p>با عشق, پدر بزرگ<br>روز پدر بزرگ 1404</p>
+</footer>
+
+<!-- Background Music -->
+<audio autoplay loop>
+    <source src="bg.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Scripts -->
+<script>
+// Dark Mode Toggle
+const toggle = document.getElementById('darkToggle');
+toggle.addEventListener('click', () => {
+    document.body.classList.toggle('dark');
+});
+
+// Fade-in on Scroll
+const faders = document.querySelectorAll('.fade');
+const appearOnScroll = new IntersectionObserver(function(entries) {
+    entries.forEach(entry => {
+        if(entry.isIntersecting){
+            entry.target.classList.add('show');
+        }
+    });
+}, {threshold: 0.2});
+
+faders.forEach(fade => {
+    appearOnScroll.observe(fade);
+});
+</script>
+
+</body>
+</html>
